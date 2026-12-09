@@ -1,35 +1,34 @@
 # Worktime Bot
 
-Bot Telegram pentru pontajul angajaților, construit cu `python-telegram-bot` v20, SQLite și SQLAlchemy.
+Telegram bot for employee time tracking, built with `python-telegram-bot` v20, SQLite and SQLAlchemy.
 
-## Funcționalități
+## Features
 
-- înregistrare automată a angajaților la `/start`
-- butoane persistente pentru `START`, `START MASĂ`, `STOP MASĂ`, `STOP`
-- stocare locală în SQLite
-- rapoarte Excel săptămânale și lunare
-- rapoarte automate cu APScheduler
+- automatic employee registration on `/start`
+- persistent buttons for `START`, `START MASĂ` (lunch start), `STOP MASĂ` (lunch end), `STOP`
+- local storage in SQLite
+- weekly and monthly Excel reports
+- automatic scheduled reports with APScheduler
 
-## Configurare locală
+## Local setup
 
-1. Creează un fișier `.env` pornind de la `.env.example`.
-2. Completează `BOT_TOKEN`, `ADMIN_CHAT_ID` și `TIMEZONE`.
-3. Instalează dependențele cu `pip install -r requirements.txt`.
-4. Pornește botul cu `python main.py`.
+1. Create a `.env` file from `.env.example`.
+2. Fill in `BOT_TOKEN`, `ADMIN_CHAT_ID` and `TIMEZONE`.
+3. Install the dependencies with `pip install -r requirements.txt`.
+4. Start the bot with `python main.py`.
 
-## Deploy pe Railway
+## Deploy on Railway
 
-1. Creează botul în Telegram cu [@BotFather](https://t.me/BotFather) și salvează tokenul primit ca `BOT_TOKEN`.
-2. Obține `ADMIN_CHAT_ID` cu [@userinfobot](https://t.me/userinfobot).
-3. Fă upload sau fork al proiectului pe GitHub.
-4. Conectează Railway.app la repository-ul tău.
-5. În Railway Dashboard, adaugă variabilele de mediu `BOT_TOKEN`, `ADMIN_CHAT_ID` și `TIMEZONE`.
-6. Verifică build-ul și pornește serviciul cu command-ul `python main.py`.
+1. Create the bot in Telegram with [@BotFather](https://t.me/BotFather) and save the token as `BOT_TOKEN`.
+2. Get your `ADMIN_CHAT_ID` from [@userinfobot](https://t.me/userinfobot).
+3. Upload or fork the project to GitHub.
+4. Connect Railway.app to your repository.
+5. In the Railway dashboard, add the `BOT_TOKEN`, `ADMIN_CHAT_ID` and `TIMEZONE` environment variables.
+6. Check the build and start the service with `python main.py`.
 
-## Cum verifici că funcționează
+## How to check it works
 
-1. Trimite `/start` botului din Telegram.
-2. Apasă butoanele de pontaj și verifică mesajele de confirmare.
-3. Din contul de admin, rulează `/echipa`, `/azi` sau `/raport @username`.
-4. Verifică dacă fișierele Excel sunt trimise corect la comenzile automate sau manuale.
-
+1. Send `/start` to the bot in Telegram.
+2. Press the time-tracking buttons and check the confirmation messages.
+3. From the admin account, run `/echipa` (team), `/azi` (today) or `/raport @username` (report).
+4. Check that the Excel files arrive correctly for both scheduled and manual commands.
