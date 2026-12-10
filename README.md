@@ -32,3 +32,7 @@ Telegram bot for employee time tracking, built with `python-telegram-bot` v20, S
 2. Press the time-tracking buttons and check the confirmation messages.
 3. From the admin account, run `/echipa` (team), `/azi` (today) or `/raport @username` (report).
 4. Check that the Excel files arrive correctly for both scheduled and manual commands.
+
+## License
+
+Code: MIT, see [LICENSE](LICENSE).
